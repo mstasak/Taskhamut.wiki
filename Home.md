@@ -10,4 +10,4 @@ I may use it personally, but have no plans for developing the polish and capabil
 
 So far I'm attempting to build the master-detail structure myself, but I may switch to the Windows Community Toolkit version for simplicity.  My implementation is running into limitations sending some events from the View to the ViewModel as commands. The trigger approach feels complicated and verbose - messy.  Running events directly to handlers in the VM creates excessive coupling.
 
-Future directions may include using alternate backends like MSSQL and MongoDB; implementing task categories edited with a dropdown category list; enhancing tasks with icons, priorities, due dates, etc.; and implementing some form of popup detail editor.  Then port it to Maui on WASM, Mac, iOS, and Android! (maaaaybe)
+Future directions may include using alternate backends like MSSQL and MongoDB; implementing task categories edited with a dropdown checkbox list of categories; enhancing tasks with icons, priorities, due dates, value weights; reward system, aggregate chart; etc.; and implementing some form of popup detail editor.  Then port it to Maui on WASM, Mac, iOS, and Android! (maaaaybe)
